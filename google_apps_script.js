@@ -1,4 +1,5 @@
-
+// Google Apps Script: Code.gs
+// Keep your existing folderId in place of PASTE_YOUR_FOLDER_ID_HERE!
 
 function getOrCreateSubfolder(parentFolder, subfolderName) {
   if (!subfolderName || String(subfolderName).trim() === "") {
@@ -43,7 +44,7 @@ function findFileInFolderOrSubfolders(rootFolder, filename, subfolderName) {
 
 function doPost(e) {
   try {
-    var folderId = "1vmfuT15SfLGsHbu_La7xgr6KiqV7pjEl"; // <-- Keep your existing Folder ID!
+    var folderId = "1xFAmVrgCAyk6FZZ5DPu_vJ1xvIKiaVo8"; // <-- Keep your existing Folder ID!
     var data = JSON.parse(e.postData.contents);
     var rootFolder = DriveApp.getFolderById(folderId);
 
