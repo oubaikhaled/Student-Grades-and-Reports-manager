@@ -10,7 +10,7 @@ LOCK_TIMEOUT_SECONDS = 600   # 10 minutes: auto-releases if an admin closes thei
 MAX_PHOTO_MB = 30            # per homework photo; full-size photos from 50-200 MP phone cameras fit
 MAX_TOTAL_UPLOAD_MB = 200    # all files in one homework submission together
 
-DEFAULT_DRIVE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyLOJdL4kViRmyqtjETxu6qjjVi98MaqymDvemG8mA6PPGGuhf9WR0dqDrh8sVa5VBTug/exec"
+DEFAULT_DRIVE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbztx3qOtXAeGMQRZgYtBdJEs3l0Q2Q26kSkNmXImj6qNztNNDbpORrpbsqLMcSSbm-j/exec"
 
 # Pre-filled into the Feedback Report box when a student has no report yet.
 # Admins can change it per kind from the grading page (stored in bot_settings).

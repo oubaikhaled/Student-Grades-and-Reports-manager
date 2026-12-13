@@ -11,7 +11,7 @@ from PIL import Image
 
 logger = logging.getLogger("ai_grading")
 
-DEFAULT_GAS_URL = "https://script.google.com/macros/s/AKfycbyLOJdL4kViRmyqtjETxu6qjjVi98MaqymDvemG8mA6PPGGuhf9WR0dqDrh8sVa5VBTug/exec"
+DEFAULT_GAS_URL = "https://script.google.com/macros/s/AKfycbztx3qOtXAeGMQRZgYtBdJEs3l0Q2Q26kSkNmXImj6qNztNNDbpORrpbsqLMcSSbm-j/exec"
 
 # Threshold of answered questions with has_working == False to trigger the "misses steps" note
 MISSING_STEPS_THRESHOLD = 0.50
